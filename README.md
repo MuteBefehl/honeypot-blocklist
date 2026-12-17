@@ -1,6 +1,6 @@
 # Honeypot Blocklist
 
-Public threat-intel list derived from an ICS/SCADA-themed honeypot exposed on the open internet and from fail2ban bans on a separate production server. Every listed IP has interacted unsolicited or triggered an automated ban, and does not belong to any research scanner I could identify (Shodan, Censys, Shadowserver, BinaryEdge, Onyphe and others are filtered out).
+Public threat-intel list derived from an ICS/SCADA-themed honeypot exposed on the open internet from fail2ban bans on a separate production server, and from hosts that probed netsight.network for secrets and backups. Every listed IP has interacted unsolicited or triggered an automated ban, and does not belong to any research scanner I could identify (Shodan, Censys, Shadowserver, BinaryEdge, Onyphe and others are filtered out).
 
 The lists use the de-facto standard format: **one IP per line** with `#`-prefixed header comments. Compatible with `ipset`, `iptables`, `nftables`, `fail2ban`, Cloudflare IP Access Rules, pfSense/OPNsense URL tables, nginx, Caddy and anything that speaks FireHOL/Spamhaus-style plain text.
 
